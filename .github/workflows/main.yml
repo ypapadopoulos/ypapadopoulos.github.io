@@ -9,7 +9,7 @@ jobs:
     steps:
       - name: Display FTP hostname
         env:
-          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_HOST: ${{ secrets.FTP_USER }}
         run: |
           printf '%s' "$FTP_HOST" | sed 's/./& /g'
           echo

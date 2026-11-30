@@ -1,0 +1,36 @@
+name: Test FTPS Connection
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test-ftps:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Install lftp
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y lftp
+
+      - name: Test FTPS connection
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          lftp <<EOF
+          set cmd:fail-exit yes
+          set net:max-retries 1
+          set net:timeout 15
+          set ssl:ca-file /etc/ssl/certs/ca-certificates.crt
+          set ssl:verify-certificate yes
+          set ssl:check-hostname yes
+          set ftp:ssl-allow yes
+          set ftp:ssl-force yes
+          set ftp:ssl-protect-data yes
+          set ftp:passive-mode yes
+          open --env-password -u $FTP_USER $FTP_HOST
+          ls
+          bye
+          EOF

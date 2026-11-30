@@ -93,7 +93,18 @@ def read_excel_table(config):
     workbook = load_workbook(config["input"], data_only=True)
     worksheet = workbook[config["sheet"]]
     table = worksheet.tables[config["table"]]
-    cells = worksheet[table.ref]
+    from openpyxl.utils.cell import range_boundaries
+
+    min_col, min_row, max_col, max_row = range_boundaries(table.ref)
+
+    max_row = min(max_row, worksheet.max_row)
+
+    cells = tuple(worksheet.iter_rows(
+        min_row=min_row,
+        max_row=max_row,
+        min_col=min_col,
+        max_col=max_col,
+    ))
 
     headers = [text(cell.value) for cell in cells[0]]
     rows = []

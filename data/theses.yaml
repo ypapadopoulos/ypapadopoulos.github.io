@@ -17,6 +17,7 @@
     el: Η παρούσα διπλωματική εργασία πραγματεύεται την ανάπτυξη και αξιολόγηση ενός μη επεμβατικού οπτικού βιοαισθητήρα βασισμένου στη Συμβολομετρία Αυτο-Ανάμιξης (Self-Mixing Interferometry, SMI) για την ανίχνευση και τον διαχωρισμό κινήσεων του ανθρώπινου χεριού. Χρησιμοποιώντας μία VCSEL στα 850 nm, η οποία λειτουργεί εντός του οπτικού παραθύρου των ιστών, η ανέπαφη διάταξη καταγράφει τις κινήσεις τενόντων και μυών στην περιοχή του καρπού μέσω οπτικής ανάδρασης. Η επεξεργασία των σημάτων βασίζεται σε έναν αλγόριθμο RMS Envelope, δυναμική κατωφλίωση και φασματική ανάλυση μέσω FFT, επιτρέποντας τη χρονική τμηματοποίηση και τον χαρακτηρισμό διαφορετικών κινηματικών γεγονότων. Τα αποτελέσματα δείχνουν ότι διαφορετικές κινήσεις του χεριού εμφανίζουν διακριτά φασματικά αποτυπώματα, επιτρέποντας τον αξιόπιστο διαχωρισμό μεταξύ κάμψης δακτύλων και σύσπασης της γροθιάς. Συνολικά, η εργασία καταδεικνύει τις δυνατότητες της τεχνικής SMI για την ανάπτυξη ενός οπτικού αισθητήρα μηχανομυογραφίας ικανού
       να εξάγει αξιόπιστα χαρακτηριστικά για ταξινόμηση κινήσεων σε πραγματικό χρόνο.
   github_repository: https://github.com/Biophotonics-NTUA/smyography
+
 - id: 2026-melachroinoudis
   slug: 2026-melachroinoudis
   date: '2026-07-10'
@@ -34,6 +35,7 @@
   summary:
     en: This diploma thesis presents the development, optimization, and experimental validation of an innovative optical projection system for enhancing the Laser-Induced Forward Transfer (LIFT) technique in microfabrication and two-dimensional printing applications. The proposed approach replaces conventional serial scanning with dynamic laser beam shaping using a Digital Micromirror Device (DMD), enabling the rapid transfer of complex patterns in a single exposure. A complete experimental setup was developed and evaluated, and surface ablation and printing experiments were performed on gold and nickel–graphene samples, with characterization by optical microscopy and SEM. The results demonstrate a spatial resolution approaching the theoretical diffraction limit (475 nm), highlighting the advantages of parallel projection over conventional scanning for microfabrication applications.
     el: Η παρούσα διπλωματική εργασία πραγματεύεται την ανάπτυξη, βελτιστοποίηση και πειραματική τεκμηρίωση μιας καινοτόμου οπτικής διάταξης προβολής για την αναβάθμιση της τεχνικής Laser-Induced Forward Transfer (LIFT) σε εφαρμογές μικροκατασκευής και δισδιάστατης εκτύπωσης. Η προτεινόμενη διάταξη αντικαθιστά την παραδοσιακή σειριακή σάρωση με δυναμική διαμόρφωση της δέσμης λέιζερ μέσω DMD, επιτρέποντας τη μεταφορά σύνθετων μοτίβων σε μία μόνο έκθεση. Αναπτύχθηκε και αξιολογήθηκε πλήρης πειραματική διάταξη, ενώ πραγματοποιήθηκαν πειράματα επιφανειακής αφαίρεσης και εκτύπωσης σε δείγματα χρυσού και νικελίου-γραφενίου, με χαρακτηρισμό μέσω οπτικής μικροσκοπίας και SEM. Τα αποτελέσματα δείχνουν ότι η διάταξη επιτυγχάνει χωρική διακριτική ικανότητα που προσεγγίζει το θεωρητικό όριο περίθλασης (475 nm), αναδεικνύοντας τα πλεονεκτήματα της παράλληλης προβολής έναντι της συμβατικής σάρωσης για εφαρμογές μικροκατασκευής.
+
 - id: 2026-alijaj
   slug: 2026-alijaj
   date: '2026-07-08'

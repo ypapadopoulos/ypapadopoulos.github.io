@@ -58,6 +58,15 @@ jobs:
           hugo \
             --cleanDestinationDir \
             --minify
+      
+      - name: Website statistics
+        run: |
+          echo "Total website size:"
+          du -sh public/
+          echo "Number of files:"
+          find public/ -type f | wc -l
+          echo "Number of directories:"
+          find public/ -type d | wc -l
 
       - name: Install lftp
         run: |
@@ -80,6 +89,6 @@ jobs:
           set ftp:ssl-protect-data yes
           set ftp:passive-mode yes
           open --env-password -u $FTP_USER $FTP_HOST
-          mirror -R ./public/ ./ --delete --parallel=5
+          mirror -R ./public/ ./ --delete --parallel=5 --verbose=2
           bye
           EOF
